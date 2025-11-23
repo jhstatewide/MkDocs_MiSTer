@@ -19,7 +19,7 @@ Here are the SNES enhancement chips currently supported with some example games 
 
 Currently the only enhancement chips not supported are MX15001TFC (Nintendo Power Flash Cartridges), ST011 (Hayazashi Nidan Morita Shougi), and ST018 (Hayazashi Nidan Morita Shougi 2). This is mostly because the core is already near the limit of what the DE10-Nano's Cyclone V is capable of fitting into it's design.
 
-### SNES Enancement Chip Example Video
+### SNES Enhancement Chip Example Video
 ![type:video](videos/snes-chips.mp4)
 
 ## Satellaview Support
